@@ -1,0 +1,13 @@
+.kotak {
+    width: 200px;
+    padding: 20px;
+    border;2px solid #1d4ed8;
+}
+
+200 + 40 + + =244px
+
+*,*::before,*::after {box-sizing: border-box;}
+.kotak {width: 200px;}
+
+.atas {margin-button: 20px;}
+.bawah{margin-top: 32px;}
